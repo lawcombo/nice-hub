@@ -401,6 +401,22 @@
       "fileSizeBytes": 5016355,
       "pageCount": 3,
       "modifiedAt": "2026-12-02T06:22:00.133Z"
+    },
+    {
+      "id": "category-mwd104f5-brochure-mx5tiubg",
+      "category": "category-mwd104f5",
+      "type": "brochure",
+      "format": "docx",
+      "title": "test",
+      "description": "ㅅㄷㄴㅅ",
+      "file": "assets/materials/category-mwd104f5/brochures/20261202-164224-test.docx",
+      "thumbnail": "",
+      "updatedAt": "2026-12-02",
+      "registeredAt": "2026-12-02T07:42:24.843Z",
+      "isSecure": true,
+      "isPublished": true,
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "fileSizeBytes": 42947
     }
   ]
 }
