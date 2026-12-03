@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "nice-hub-shell-v147";
+const CACHE_NAME = "nice-hub-shell-v148";
 const APP_SHELL = [
   "./",
   "./index.html",
